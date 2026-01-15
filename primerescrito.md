@@ -1,0 +1,19 @@
+# Primer escrito
+
+Esta es la primera vez que tomo el tiempo de sentarme a escribir. Es difícil saber por dónde comenzar. Pero voy a empezar por el momento que se quedó en mi mente y que inyectó en mí la primera motivación de escribir este año. Esta historia tiene mucho que ver con mi primer obstáculo para escribir este texto: la "ñ".
+
+Mi historia es simple y relativamente común: nací y crecí en mi país, Colombia, me crié por más de veinte años en Bogotá. Tengo impregnada la cultura y la manera de ser del centro del país. Amo mi gente y disfruto de muchas de las características poco convencionales y poco formales de los latinos. Sin embargo, cuando tuve la oportunidad de mudarme al primer mundo, la tomé.
+
+Tenía yo veintiún años y estudiaba ingeniería electrónica en la Universidad Nacional de Colombia. Un simple día recibí un correo electrónico que describía cómo aplicar a un programa para estudiar un año en otro país. Debo confesar que la lista de países era relativamente larga, pero debía elegir tres y elegí: Alemania, Francia y Estados Unidos. Para hacer la historia corta: un año después de recibir este correo, me encontraba en un avión yendo de Bogotá a París.
+
+Dos años más tarde me encontraba trabajando tiempo completo en una empresa multinacional que desarrolla partes para automóviles. Años más tarde estaba renovando mi visa para poder residir cinco años más en Francia y poco después presenté la entrevista para obtener la nacionalidad francesa. Había construido mi vida en otro país, a un océano de distancia de la tierra donde crecí.
+
+Acabo de resumir los últimos ocho años de mi vida en tres párrafos, pero fácilmente podría escribir un libro entero sobre el choque cultural o, aunque no muy numerosas, sobre mis relaciones amorosas fallidas o, claro, sobre mi relación amorosa exitosa. El tiempo avanza y la energía se transforma. Ocho años de mi energía se han convertido en una lista interminable de anécdotas, historias, pensamientos, lecciones, conversaciones y viajes que necesitarían otra vida para ser escritos.
+
+Pero hoy solo quería escribir sobre una anécdota en particular. La anécdota que puso en cuestión mi definición de hogar. ¿Qué significa hogar? ¿Es el sitio donde vivimos? ¿O donde nos sentimos cómodos? ¿O donde está nuestra familia? ¿O donde nacimos? Mi hogar durante mucho tiempo fue Bogotá, y hace unos meses fui a visitar a mi familia allá. Fui solo, porque no solo hice mi vida en el extranjero, sino que encontré el amor de mi vida en el extranjero y ella también era como yo: había dejado atrás su tierra para crear una nueva vida en Francia.
+
+Volviendo a la anécdota: Pasé unas cuantas semanas con mi familia en Colombia y llegó el momento de volver a Francia, a mi verdadera vida. Después de un largo vuelo, llegué al aeropuerto de Schiphol en Ámsterdam, ya se había vuelto casi una rutina: esperar en el avión a que los pasajeros de adelante salgan, caminar largos trayectos, echar un vistazo a las tiendas con productos locales y de lujo para luego pasar por el control migratorio.
+
+Siempre he querido saber qué información ve el policía de la frontera cuando pasa mi pasaporte por esa máquina, pero para mí está claro que, entre más viajo, menos duda veo en sus rostros. O tal vez será mi cara la que ha cambiado.
+
+Esta vez el policía me saluda con una sonrisa, toma mi pasaporte, automáticamente le entrego mi tarjeta de residencia francesa, la toma, hace una broma respecto al clima ,era invierno en Europa, y me pregunta en inglés: "So you're going home?". Al ver mi tarjeta de residencia y sin saberlo, su pregunta se transformó en mi cabeza: "¿Volviendo al hogar?" Pero ¿qué es el hogar? Y con una sonrisa respondí que sí, que estaba viajando de mi hogar a mi hogar, que lamentablemente suena más elegante en inglés: "from home to home".
